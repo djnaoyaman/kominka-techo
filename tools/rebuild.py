@@ -5,7 +5,9 @@ tools=Path(__file__).resolve().parent
 root=tools.parent
 ap=argparse.ArgumentParser()
 ap.add_argument('output',type=Path,help='New directory outside this checkout')
-ap.add_argument('--pages',action='store_true',help='Prepare a preview for the GitHub Pages subpath')
+target=ap.add_mutually_exclusive_group()
+target.add_argument('--pages',action='store_true',default=True,help='Build for GitHub Pages (default)')
+target.add_argument('--legacy',dest='pages',action='store_false',help='Reproduce the original pre-migration release')
 ap.add_argument('--cards',action='store_true',help='Typeset fresh share artwork using Node and sharp')
 a=ap.parse_args()
 out=a.output.resolve()

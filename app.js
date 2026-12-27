@@ -36,7 +36,7 @@ document.addEventListener('click',e=>{
 window.addEventListener('storage',e=>{if(e.key===pref+'marks'){saved=get('marks')||[];savedPage()}});
 
 let idx;
-const db=()=>idx??=(fetch('/index.json').then(r=>{if(!r.ok)throw Error('Index unavailable');return r.json()}).catch(e=>{idx=null;throw e}));
+const db=()=>idx??=(fetch('/kominka-techo/index.json').then(r=>{if(!r.ok)throw Error('Index unavailable');return r.json()}).catch(e=>{idx=null;throw e}));
 const toggleSaved=()=>{
  all('[data-save]').forEach(b=>{let on=saved.includes(b.dataset.save);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'保存を解除':'記事を保存');let n=$('span',b);if(n)n.textContent=on?'保存済み':'記事を保存'});
  $('.saved-link').classList.toggle('has-saves',saved.length>0);
@@ -75,7 +75,7 @@ async function search(){
  $('.count',d).textContent=q.length?hits.length+'件の記事':'おすすめの記事';
  target.replaceChildren();
  for(const [x] of q.length?hits:hits.slice(0,6)){
-  const a=document.createElement('a');a.className='hit cat-'+x.category;a.href='/read/'+x.id+'/';
+  const a=document.createElement('a');a.className='hit cat-'+x.category;a.href='/kominka-techo/read/'+x.id+'/';
   const m=document.createElement('small');m.textContent='#'+x.number+'　'+x.tags;a.append(m,document.createTextNode(x.title));target.append(a)
  }
  if(!hits.length)target.textContent='該当する記事はありません。短い語句でもう一度お試しください。';

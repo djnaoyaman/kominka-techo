@@ -1,7 +1,13 @@
 # 古民家再生手帖　公開記録
 
-2026年12月28日　日本時間  
-[本番](https://kominka-techo.mossyelf3.chatgpt.site/)　｜　[URL台帳](edition.json)　｜　[サイトマップ](sitemap.xml)
+## GitHub Pages 移行版
+
+[本番](https://djnaoyaman.github.io/kominka-techo/)　｜　[URL台帳](edition.json)　｜　[サイトマップ](sitemap.xml)
+
+正規URL、サイト内リンク、共有画像、サイトマップと計測対象を新しい配信先に合わせました。計測は同意した読者が対象です。
+
+## 初版の記録　2026年12月28日　日本時間  
+[旧配信先](https://kominka-techo.mossyelf3.chatgpt.site/)　｜　[URL台帳](edition.json)　｜　[サイトマップ](sitemap.xml)
 
 公開先は一般公開の既存サイトです。第6版を午前0時38分に反映し、午前0時44分までに検査しました。GitHubでの配信物の保存先は main の `b86f499` です。公開用ファイルを変えず、再生成用の原稿と検査手順を別のコミットに収めています。GitHub Pagesでの配信は開始していません。
 

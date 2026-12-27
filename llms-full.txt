@@ -3,7 +3,7 @@
 > 古民家の手入れ、改修と利活用を扱う日本語の専門誌です。作業前の注意点と各記事の出典をあわせてご確認ください。
 
 ## 天井板を一枚はがす前に、石綿の有無を調べる
-https://kominka-techo.mossyelf3.chatgpt.site/read/asbestos-before-diy/
+https://djnaoyaman.github.io/kominka-techo/read/asbestos-before-diy/
 
 築百年の家に、白い天井板が一枚。家の年齢は知っている。では、この板は何歳だろう。
 
@@ -24,7 +24,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/asbestos-before-diy/
 - https://www.env.go.jp/air/asbestos/post_87.html
 
 ## ワインを味わい、家族の歴史に出会う納屋の店
-https://kominka-techo.mossyelf3.chatgpt.site/read/aveleda-wine/
+https://djnaoyaman.github.io/kominka-techo/read/aveleda-wine/
 
 ワインを売る店で、窓と窓のあいだの壁を空けておく。そこに五代分の家族の話が入る。
 
@@ -44,7 +44,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/aveleda-wine/
 - https://company.aveleda.com/en/wine-tourism/aveleda
 
 ## 無塗装の木棚のほこりを、柔らかな刷毛で払う
-https://kominka-techo.mossyelf3.chatgpt.site/read/bare-wood-brush/
+https://djnaoyaman.github.io/kominka-techo/read/bare-wood-brush/
 
 茶箪笥を空にしても、茶碗の数がわかる。棚板にうっすら、丸い跡。無塗装の木は、濡れ雑巾で拭くと毛羽立ち、汚れを吸い込むことがある。乾いた刷毛を一本。
 
@@ -64,7 +64,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/bare-wood-brush/
 - https://www.ishiwata.mhlw.go.jp/business/reform-customer/
 
 ## 黒い板壁に光を通し、干し草の納屋を仕事場に
-https://kominka-techo.mossyelf3.chatgpt.site/read/bolberg-office/
+https://djnaoyaman.github.io/kominka-techo/read/bolberg-office/
 
 干し草をしまうのに具合のいい暗さが、机を並べた途端に具合が悪くなる。オランダのボルベルグで、黒い板壁に光を通した納屋がある。
 
@@ -85,7 +85,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/bolberg-office/
 - https://www.archdaily.com/368300/flemish-barn-bolberg-arend-groenewegen-architect
 
 ## 真鍮の引き手を磨く前に、古色を残す手入れ
-https://kominka-techo.mossyelf3.chatgpt.site/read/brass-pulls/
+https://djnaoyaman.github.io/kominka-techo/read/brass-pulls/
 
 箪笥の引き手に彫った花は、くぼみが暗いからよく見える。指の掛かる所だけ、金色に光っている。私なら、ここで磨き粉の蓋を閉める。
 
@@ -106,7 +106,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/brass-pulls/
 - https://www.homesandgardens.com/advice/how-to-restore-brass
 
 ## 町を訪ねる人と、ご近所さんが居合わせる韓屋
-https://kominka-techo.mossyelf3.chatgpt.site/read/bukchon-center/
+https://djnaoyaman.github.io/kominka-techo/read/bukchon-center/
 
 ご近所さんがお喋りをする部屋がある。奥の離れには何があるかというと、ご近所さんがお喋りをする部屋が、もう一つある。
 
@@ -126,7 +126,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/bukchon-center/
 - https://hanok.seoul.go.kr/m/eng/exp/expCenter.do?tab=1
 
 ## 古民家カフェの厨房は、昼の献立から設計する
-https://kominka-techo.mossyelf3.chatgpt.site/read/cafe-kitchen-plan/
+https://djnaoyaman.github.io/kominka-techo/read/cafe-kitchen-plan/
 
 「スープとパン」。黒板には六文字で済む。よく晴れた日曜の昼、どこで何食つくるか。岩手県の案内を手に、古い流しのある台所を図面にしてみる。
 
@@ -147,7 +147,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/cafe-kitchen-plan/
 - https://www.pref.iwate.jp/kurashikankyou/anzenanshin/shoku/joho/1049750.html
 
 ## 土壁の左官入門、見本板でこてを入れる頃合いを知る
-https://kominka-techo.mossyelf3.chatgpt.site/read/clay-trowel/
+https://djnaoyaman.github.io/kominka-techo/read/clay-trowel/
 
 こてで筋を一本消す。両脇に二本できる。英国の土壁材メーカーが日本のこてを勧める手引きには、手を休める頃合いも書いてある。見本板で試す。
 
@@ -169,7 +169,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/clay-trowel/
 - https://www.ishiwata.mhlw.go.jp/business/reform-customer/
 
 ## 余り布で縫う、木の窓辺に置くすきま風よけ
-https://kominka-techo.mossyelf3.chatgpt.site/read/cloth-draught-roll/
+https://djnaoyaman.github.io/kominka-techo/read/cloth-draught-roll/
 
 オーストラリアでは、ドアの足元に置く風よけをドアスネークと呼ぶ。英国紙の裁縫記事をもとに、日本の小窓に合う細身の一本を考えた。古い木にテープを貼らずに済む。
 
@@ -191,7 +191,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/cloth-draught-roll/
 - https://www.fdma.go.jp/publication/ugoki/items/rei_0312_27.pdf#page=1
 
 ## 窓辺の冷えを和らげる、カーテンの裾の直し方
-https://kominka-techo.mossyelf3.chatgpt.site/read/curtain-hem/
+https://djnaoyaman.github.io/kominka-techo/read/curtain-hem/
 
 縁側のカーテンが、あと三センチ長ければ。裾を裏返してみる。その三センチが、ご丁寧に畳んで縫い込んであったりする。
 
@@ -212,7 +212,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/curtain-hem/
 - https://www.fdma.go.jp/publication/ugoki/items/rei_0312_27.pdf#page=1
 
 ## 木の開き戸が枠にこすれるときの丁番の点検
-https://kominka-techo.mossyelf3.chatgpt.site/read/door-hinge-check/
+https://djnaoyaman.github.io/kominka-techo/read/door-hinge-check/
 
 六月の戸を、六月の寸法に削っていいものか。冬に木が縮めば、余計なすき間が残りかねない。米国の住宅番組『This Old House』では、寝室の戸の上の丁番に緩みが見つかった。
 
@@ -232,7 +232,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/door-hinge-check/
 - https://www.spab.org.uk/advice/doors
 
 ## かつての牛舎と豚舎をつなぐ、農場のギャラリー
-https://kominka-techo.mossyelf3.chatgpt.site/read/durslade-farm/
+https://djnaoyaman.github.io/kominka-techo/read/durslade-farm/
 
 二人で展覧会に行く。ひとりは絵を見たい。もうひとりは、庭がいい。英国のダースレイド農場なら、玄関でいったん、さようならだ。
 
@@ -252,7 +252,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/durslade-farm/
 - https://www.hauserwirth.com/resources/9949-durslade-farm-farm-gallery/
 
 ## 春まで休む牛舎と、冬も人が訪ねる農場の母屋
-https://kominka-techo.mossyelf3.chatgpt.site/read/ebetsu-dairy/
+https://djnaoyaman.github.io/kominka-techo/read/ebetsu-dairy/
 
 北海道江別市の旧町村農場には、春まで休む建物がある。牛舎と製酪室が冬を越すあいだも、母屋には人が来る。ひとつの農場に、暦が二つ。
 
@@ -273,7 +273,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/ebetsu-dairy/
 - https://e-kasenbosai.jimdofree.com/%E6%B1%9F%E5%88%A5%E5%B8%82%E6%97%A7%E7%94%BA%E6%9D%91%E8%BE%B2%E5%A0%B4/
 
 ## 母屋に家主、離れに宿泊客。民泊の消防相談の進め方
-https://kominka-techo.mossyelf3.chatgpt.site/read/fire-safety-for-guests/
+https://djnaoyaman.github.io/kominka-techo/read/fire-safety-for-guests/
 
 縁側から声を掛ければ、庭の向こうの離れに届く。すぐそばの母屋に家主がいても、客の泊まる離れでは「家主不在」になることがある。
 
@@ -294,7 +294,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/fire-safety-for-guests/
 - https://www.morioka-fire.jp/information/333/
 
 ## 古民家再生、はじめの一歩。最初の下見で見るところ
-https://kominka-techo.mossyelf3.chatgpt.site/read/first-survey/
+https://djnaoyaman.github.io/kominka-techo/read/first-survey/
 
 古い家の鍵を渡されたら、私ならさっさと中へ入る。だから、撮り損ねる。門のところから、屋根の端と端が写る一枚を。
 
@@ -314,7 +314,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/first-survey/
 - https://www.mlit.go.jp/jutakukentiku/house/content/002049433.pdf
 
 ## 古い板の間の黒ずみ、削る前に試したい手入れ
-https://kominka-techo.mossyelf3.chatgpt.site/read/floorboard-care/
+https://djnaoyaman.github.io/kominka-techo/read/floorboard-care/
 
 廊下の真ん中が、飴色に光っている。人がよく踏むところほど、いい艶だ。気になるのは壁際の黒ずみ。雨のあと、少し広がってはいないか。
 
@@ -335,7 +335,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/floorboard-care/
 - https://historicengland.org.uk/advice/technical-advice/retrofit-and-energy-efficiency-in-historic-buildings/upgrading-thermal-elements-installing-insulation/insulating-floors-in-historic-buildings
 
 ## ふすまの小さな破れに、糸を通した厚紙を当てる
-https://kominka-techo.mossyelf3.chatgpt.site/read/fusuma-backing/
+https://djnaoyaman.github.io/kominka-techo/read/fusuma-backing/
 
 小さく破れた和ふすま。厚紙を裏に差し込むと、ふすまの中へ、すとんと落ちてしまうことがある。表の紙が残っていれば、厚紙に糸を一本通して使う。
 
@@ -355,7 +355,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/fusuma-backing/
 - https://naisouzairyou-annai.jp/fusuma/knowledge/structure.html
 
 ## 夕飯までの九十分、庭と畳の部屋で過ごす子ども食堂
-https://kominka-techo.mossyelf3.chatgpt.site/read/hirao-circle/
+https://djnaoyaman.github.io/kominka-techo/read/hirao-circle/
 
 夕飯は五時から。子どもたちは三時半からやって来る。福岡のこども食堂CIRCLEの記事を読んで、私がいちばん気になったのは、ごはんの出てこない九十分だった。
 
@@ -375,7 +375,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/hirao-circle/
 - https://konohen.media/articles/circle-kodomo-shokudo-december-2026/
 
 ## 紫波の商家に残る味。おむすび百個を握った夜
-https://kominka-techo.mossyelf3.chatgpt.site/read/hizume-hirai/
+https://djnaoyaman.github.io/kominka-techo/read/hizume-hirai/
 
 午前零時、厨房を借りた。おむすびを百個、握るために。岩手県紫波町の日詰平井邸で、酒造りがふたたび始まる少し前の話だ。
 
@@ -397,7 +397,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/hizume-hirai/
 - https://www.hiraroku.com/access
 
 ## 六十二平方メートルの馬小屋で天井の高さを味わう
-https://kominka-techo.mossyelf3.chatgpt.site/read/hobart-barn/
+https://djnaoyaman.github.io/kominka-techo/read/hobart-barn/
 
 六十二平方メートル。食卓の上の天井は低い。ほんの数歩で、屋根の裏まで視線が抜ける。平面図には、なかなか描けない広さがある。
 
@@ -417,7 +417,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/hobart-barn/
 - https://architectureau.com/articles/2015-tasmania-architecture-awards/
 
 ## 古いれんが壁の足元に、作品を支える線が走る
-https://kominka-techo.mossyelf3.chatgpt.site/read/hoian-gallery/
+https://djnaoyaman.github.io/kominka-techo/read/hoian-gallery/
 
 古いれんがと新しい白壁の境に、一本の金物が走る。ベトナムのホイアンで、絵を掛ける場所が、壁を守る仕事から生まれた。
 
@@ -437,7 +437,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/hoian-gallery/
 - https://www.anantara.com/ja/hoi-an/restaurants/art-space
 
 ## 古い馬小屋の区画を読み直し、台所と寝室を置く
-https://kominka-techo.mossyelf3.chatgpt.site/read/itaipava-stable/
+https://djnaoyaman.github.io/kominka-techo/read/itaipava-stable/
 
 庭がよく見える居間と、庭からはよく見えない寝室。眺めのいい家を考えるとき、こちらも景色の一部だったことを忘れがちだ。
 
@@ -457,7 +457,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/itaipava-stable/
 - https://www.dwell.com/article/itaipava-farm-lucas-jimeno-dualde-renovated-agricultural-building-594dd317
 
 ## 農園の機械室を食堂に。客席に下がるロープの役目
-https://kominka-techo.mossyelf3.chatgpt.site/read/ixiim-rope/
+https://djnaoyaman.github.io/kominka-techo/read/ixiim-rope/
 
 隣の席の話がよく聞こえる食堂では、こちらの話もよく聞こえるのだろう。そう思うと、客席のそばに下がる何本もの縄が気になってくる。
 
@@ -478,7 +478,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/ixiim-rope/
 - https://yucatan.chablehotels.com/es/gastronomia/
 
 ## 山の斜面に八棟。祖谷の茅葺き宿が教える道案内
-https://kominka-techo.mossyelf3.chatgpt.site/read/iya-ochiai/
+https://djnaoyaman.github.io/kominka-techo/read/iya-ochiai/
 
 風呂に行くのに、いったん外へ出る。これを風情ととるか、不便ととるか。徳島、東祖谷の茅葺きの宿には、予約の前に教えてもらえてうれしいことが、いくつもある。
 
@@ -502,7 +502,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/iya-ochiai/
 - https://www.tougenkyo-iya.jp/?page_id=6026
 
 ## 古い柱に合う棚板の色を、柿渋と端材で探す
-https://kominka-techo.mossyelf3.chatgpt.site/read/kakishibu-sample/
+https://djnaoyaman.github.io/kominka-techo/read/kakishibu-sample/
 
 古い柱の隣で、新しい棚板が妙に白い。柿渋で少し色をつけたい。端材は三枚。一度塗る分、二度塗る分。それから、何も塗らない分。
 
@@ -523,7 +523,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/kakishibu-sample/
 - https://www.simamoto.com/products/jyoukakishibu/
 
 ## 風をよけ、陽を招く。農家の玄関にできた中庭
-https://kominka-techo.mossyelf3.chatgpt.site/read/karoo-lodge/
+https://djnaoyaman.github.io/kominka-techo/read/karoo-lodge/
 
 北に向けて陽を入れ、南風をよける。書き間違いかと思いそうになる。南アフリカの話である。
 
@@ -542,7 +542,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/karoo-lodge/
 - https://visi.co.za/renovated-karoo-farmhouse/
 
 ## 風呂のない家に、本が集まる。漁村の坂の上の店
-https://kominka-techo.mossyelf3.chatgpt.site/read/kuki-bookshop/
+https://djnaoyaman.github.io/kominka-techo/read/kuki-bookshop/
 
 本屋に、風呂はいらない。三重県尾鷲市、九鬼の坂の上に、そんな当たり前のことが妙にうれしくなる店がある。
 
@@ -564,7 +564,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/kuki-bookshop/
 - https://www.tongazakabun.co/blog
 
 ## イタリアの二軒に学ぶ、外して使う床、残す石壁
-https://kominka-techo.mossyelf3.chatgpt.site/read/legnano-floor/
+https://djnaoyaman.github.io/kominka-techo/read/legnano-floor/
 
 床板が一枚、いい色になっている。別の部屋に移しても、やっぱりその一枚が好きだろうか。
 
@@ -584,7 +584,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/legnano-floor/
 - https://www.elledecor.com/it/case/a74169582/una-masseria-mediterranea-bellissima/
 
 ## 石灰塗料の色見本をつくり、障子越しの光で選ぶ
-https://kominka-techo.mossyelf3.chatgpt.site/read/limewash-swatch/
+https://djnaoyaman.github.io/kominka-techo/read/limewash-swatch/
 
 窓際でまぶしかった白が、座敷の奥では青く見える。英国でライムウォッシュと呼ぶ石灰塗料は、乾くとずいぶん明るくなる。白を選ぶのに、部屋をひと回りする。
 
@@ -605,7 +605,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/limewash-swatch/
 - https://anzeninfo.mhlw.go.jp/anzen/gmsds_label/lab1305-62-0.html
 
 ## 四室の宿に、町の記憶を案内する廊下をつくる
-https://kominka-techo.mossyelf3.chatgpt.site/read/madhav-bagh/
+https://djnaoyaman.github.io/kominka-techo/read/madhav-bagh/
 
 王家の象の背に載せる、金色の乗り物の写真がある。町の門や湖も写っている。朝食に行く途中の廊下で、その日の散歩の行き先が一つ増える。
 
@@ -625,7 +625,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/madhav-bagh/
 - https://www.cntraveller.in/story/in-vadodara-the-present-and-future-are-rooted-in-a-past-legacy-of-art/
 
 ## 古民家の改修に建築確認が必要になるのはいつか
-https://kominka-techo.mossyelf3.chatgpt.site/read/major-renovation-permit/
+https://djnaoyaman.github.io/kominka-techo/read/major-renovation-permit/
 
 見積書に「水回り一式」。二階のトイレを替えるのか。その下の床まで造り直すのか。工事の範囲で手続きが変わることがある。
 
@@ -646,7 +646,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/major-renovation-permit/
 - https://www.mlit.go.jp/jutakukentiku/content/001985187.pdf
 
 ## 中庭を囲む四室の宿が、町のスケート教室を支える
-https://kominka-techo.mossyelf3.chatgpt.site/read/marrakech-skate/
+https://djnaoyaman.github.io/kominka-techo/read/marrakech-skate/
 
 マラケシュへ行く荷物に、誰かに譲るスケート靴を入れる。そんな客に、ちょっと宿代をまけてくれる宿がある。
 
@@ -667,7 +667,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/marrakech-skate/
 - https://www.riadalena.com/post/a-note-from-the-owner
 
 ## 古民家を一棟貸しの宿にする。民泊と旅館業の選び方
-https://kominka-techo.mossyelf3.chatgpt.site/read/minpaku-or-inn/
+https://djnaoyaman.github.io/kominka-techo/read/minpaku-or-inn/
 
 お盆と正月、予約表には先に家族の名前が入る。そんな家にときどき客を泊めるのか、一年じゅう一棟貸しの宿を営むのか。写真は同じでも、手続きと費用は違う。
 
@@ -688,7 +688,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/minpaku-or-inn/
 - https://www.pref.iwate.jp/kurashikankyou/anzenanshin/seikatsueisei/1016554/1016555.html
 
 ## 結露か雨漏りか、窓と壁の湿りを見分ける記録法
-https://kominka-techo.mossyelf3.chatgpt.site/read/moisture-log/
+https://djnaoyaman.github.io/kominka-techo/read/moisture-log/
 
 窓の下に水滴。壁の隅にはしみ。気づいたのは同じ朝でも、原因まで同じとは限らない。カナダ保健省の資料を手掛かりに、朝晩一行ずつ記録する。
 
@@ -709,7 +709,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/moisture-log/
 - https://home.tokyo-gas.co.jp/housing/gas_user/safe/ventilation.html
 
 ## 古い納屋で録音する人と、隣で眠る人のために
-https://kominka-techo.mossyelf3.chatgpt.site/read/music-barn/
+https://djnaoyaman.github.io/kominka-techo/read/music-barn/
 
 音楽を止めたあとが、案外うるさい。古い納屋で曲を録り、隣で誰かが眠る。米国の「Music Barn」には、その両方の時間がある。
 
@@ -728,7 +728,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/music-barn/
 - https://www.dwell.com/home/music-barn-378ea4f1
 
 ## 冬は畳、春から土間へ。織屋の町家で土をこねる
-https://kominka-techo.mossyelf3.chatgpt.site/read/nishijin-clay/
+https://djnaoyaman.github.io/kominka-techo/read/nishijin-clay/
 
 陶芸教室にいちばんいい部屋はどこか。京都、西陣の米澤工房では、これだけでは答えが出ない。何月の話ですか。
 
@@ -748,7 +748,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/nishijin-clay/
 - https://y-kobo.net/school/item.html
 
 ## コンセントを増やす前に、朝と夜の台所を描く
-https://kominka-techo.mossyelf3.chatgpt.site/read/old-house-electricity/
+https://djnaoyaman.github.io/kominka-techo/read/old-house-electricity/
 
 湯が沸いてからパンを焼けば、たしかに順番に使える。でも朝は、パンが焼ける頃に湯が沸いてほしい。足もとには小さな暖房も欲しい。
 
@@ -769,7 +769,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/old-house-electricity/
 - https://www.nite.go.jp/jiko/chuikanki/poster/kaden/2022022402.html
 
 ## 月に一度、古民家をひらく。最初の体験会の設計図
-https://kominka-techo.mossyelf3.chatgpt.site/read/open-day/
+https://djnaoyaman.github.io/kominka-techo/read/open-day/
 
 「この家で何ができますか」と聞かれると、返事に困る。「あの人に、あれを教わりたい」なら、いくつか浮かぶ。例えば、六人でひとつの机を囲む土曜日。
 
@@ -789,7 +789,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/open-day/
 - https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/001620493.pdf#page=2
 
 ## ジャワの古材をバリに運び、住まいの隣に藍染め工房
-https://kominka-techo.mossyelf3.chatgpt.site/read/payangan-indigo/
+https://djnaoyaman.github.io/kominka-techo/read/payangan-indigo/
 
 昼間、みんなで藍の葉をより分けた床が、夜には旅の人の寝床になる。バリ島パヤンガンの丘にある染め工房「Tian Taru」の二階だ。
 
@@ -810,7 +810,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/payangan-indigo/
 - https://www.tiantaru.com/course-notes
 
 ## 大きな木を囲む読書室。枝と同じ高さで本を開く
-https://kominka-techo.mossyelf3.chatgpt.site/read/pelissanne-tree/
+https://djnaoyaman.github.io/kominka-techo/read/pelissanne-tree/
 
 二階に上がるだけで、木に登ったような心地がする。南フランスの図書館の設計をたどっていくと、木の根の話に行き着いた。
 
@@ -831,7 +831,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/pelissanne-tree/
 - https://www.ville-pelissanne.fr/equipements-culturels/
 
 ## 漆喰と柱の境目をまっすぐに。端材で養生を練習する
-https://kominka-techo.mossyelf3.chatgpt.site/read/plaster-masking/
+https://djnaoyaman.github.io/kominka-techo/read/plaster-masking/
 
 漆喰の縁が、テープと一緒にはがれる。柱の際まで、きちんと貼りすぎたのかもしれない。石膏ボードと角材で、塗る前の一、二ミリの加減を練習する。
 
@@ -852,7 +852,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/plaster-masking/
 - https://www.umakunureru.com/how-to-nureru/%E7%9F%B3%E8%86%8F%E3%83%97%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AB%E5%A1%97%E3%82%8B/
 
 ## 雨どいの詰まりを疑ったら、地上から水の道を追う
-https://kominka-techo.mossyelf3.chatgpt.site/read/rainwater-route/
+https://djnaoyaman.github.io/kominka-techo/read/rainwater-route/
 
 雨がやんでも、玄関脇の柱の根元だけが乾かない。雨どいを下りた水は、地面に着いてから、どっちへ行ったのだろう。スコットランドの保存機関にならい、地上から水の道を追う。
 
@@ -873,7 +873,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/rainwater-route/
 - https://historicengland.org.uk/advice/your-home/maintain-repair/decay/
 
 ## 写真が百枚あっても迷わない、部屋の見取り図の描き方
-https://kominka-techo.mossyelf3.chatgpt.site/read/room-map/
+https://djnaoyaman.github.io/kominka-techo/read/room-map/
 
 写真が百枚ある。引き手の細工まで、実によく写っている。で、どこのふすまだっけ。英国の歴史建築の記録法を借りて、一部屋をノートの見開きに収めてみる。
 
@@ -893,7 +893,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/room-map/
 - https://historicengland.org.uk/images-books/publications/understanding-historic-buildings/
 
 ## 養鶏場の片隅で、築三百年を超す石の家が宿に
-https://kominka-techo.mossyelf3.chatgpt.site/read/sa-taronja/
+https://djnaoyaman.github.io/kominka-techo/read/sa-taronja/
 
 鶏舎が三棟。一棟が八十メートルもある。マヨルカ島のサ・タロンハで、再整備の最初に手を入れたのは、傍らの石の家だった。
 
@@ -914,7 +914,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/sa-taronja/
 - https://www.sataronja.eu/
 
 ## 外す前に行き先を決める。古建具と古材の譲り方
-https://kominka-techo.mossyelf3.chatgpt.site/read/salvage/
+https://djnaoyaman.github.io/kominka-techo/read/salvage/
 
 磨りガラスの格子戸が四枚。二枚は新しい洗面所にちょうどいい。あとの二枚をどうしよう。これを考えるのにいちばん向かない日が、解体の当日だ。
 
@@ -934,7 +934,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/salvage/
 - https://rebuildingcenter.jp/faq/
 
 ## 雨、落ち葉、雪。古民家の一年を手入れの暦にする
-https://kominka-techo.mossyelf3.chatgpt.site/read/seasons/
+https://djnaoyaman.github.io/kominka-techo/read/seasons/
 
 水道管が凍った日を、手帖に書いておく。翌年の同じ日に丸をつけたのでは、ひょっとすると、また凍る。丸は、少し手前につける。
 
@@ -954,7 +954,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/seasons/
 - https://www.mlit.go.jp/common/001229847.pdf#page=14
 
 ## 障子がつかえる木の敷居、すべりテープを貼り替える
-https://kominka-techo.mossyelf3.chatgpt.site/read/shikii-strip/
+https://djnaoyaman.github.io/kominka-techo/read/shikii-strip/
 
 あと少しで閉まるというのに、障子がつかえる。敷居の溝をのぞくと、細いテープが波を打っている。川口技研の「敷居スベリ」を例に、貼り替えてみる。
 
@@ -975,7 +975,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shikii-strip/
 - https://www.kawaguchigiken.co.jp/products/safety/shikii.html
 
 ## 紫波から来た曲屋。土間と囲炉裏が出会うところ
-https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-magai/
+https://djnaoyaman.github.io/kominka-techo/read/shiwa-magai/
 
 長靴を脱ぐほどの用はない。けれど、ちょっと火にはあたりたい。岩手県紫波町舟久保から川崎へ移された工藤家住宅には、じつにいいところに囲炉裏がある。
 
@@ -995,7 +995,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-magai/
 - https://www2.pref.iwate.jp/~hp0910/tenji_floor/okugai_minka_magariya.html
 
 ## 古民家の補助金、住む場合と人を招く場合の違い
-https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-reuse-grants/
+https://djnaoyaman.github.io/kominka-techo/read/shiwa-reuse-grants/
 
 ここに住む。ここで木工教室を開く。同じ家でも、使い方で選ぶ補助金が違う。岩手県紫波町の例を見てみよう。
 
@@ -1016,7 +1016,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-reuse-grants/
 - https://www.mlit.go.jp/jutakukentiku/house/reform/consumer.html
 
 ## 冬の紫波、空き家の鍵を閉める前に。水抜きの引き継ぎ
-https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-winter/
+https://djnaoyaman.github.io/kominka-techo/read/shiwa-winter/
 
 日曜の夕方、鍵をかける。次に来るのは二週間後。台所の水は抜いた。で、離れの流しは？　冬の紫波で、帰り道に思い出したくないことがある。
 
@@ -1037,7 +1037,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shiwa-winter/
 - https://www.town.shiwa.iwate.jp/soshiki/3_2/3_3/572.html/
 
 ## 障子紙を一枚で張り替える、曲がりを防ぐ仮留め
-https://kominka-techo.mossyelf3.chatgpt.site/read/shoji-roll/
+https://djnaoyaman.github.io/kominka-techo/read/shoji-roll/
 
 張り始めはまっすぐだったのに、最後のひと角で紙が足りない。幅の広い障子紙を一枚で張るときは、のりを付ける前に、一度ころがしてみる。
 
@@ -1059,7 +1059,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shoji-roll/
 - https://www.olfa.co.jp/howto.html
 
 ## 破れた障子紙を一マスだけ、桟に沿って張り替える
-https://kominka-techo.mossyelf3.chatgpt.site/read/shoji-square/
+https://djnaoyaman.github.io/kominka-techo/read/shoji-square/
 
 下から二段目。そこだけ光がまぶしい。障子用のりで張った和紙なら、紙がまだ丈夫なうちに、破れた一マスだけ張り替えられる。
 
@@ -1081,7 +1081,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/shoji-square/
 - https://www.olfa.co.jp/howto.html
 
 ## 戸車付き引き戸の重さを、下レールの掃除で確かめる
-https://kominka-techo.mossyelf3.chatgpt.site/read/sliding-track/
+https://djnaoyaman.github.io/kominka-techo/read/sliding-track/
 
 洗面所の引き戸が、毎回、同じ所でごとりと鳴る。戸の下に車輪があれば、敷居用のテープは使えない。扉は外さず、レールの見える所から掃除する。
 
@@ -1101,7 +1101,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/sliding-track/
 - https://faq.daiken.jp/faq/show/189?category_id=371&site_domain=user
 
 ## 舟を伏せたような納屋に、動かせる三つの箱を置く
-https://kominka-techo.mossyelf3.chatgpt.site/read/slotfelt-barn/
+https://djnaoyaman.github.io/kominka-techo/read/slotfelt-barn/
 
 この広い納屋を見てほしい。そう思って展示を入れると、肝心の広い納屋が見えなくなる。デンマークの「Slotfelt」には、黒い箱が三つある。
 
@@ -1122,7 +1122,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/slotfelt-barn/
 - https://realdania.dk/nyhedsoverblik/nyheder/2014/slotfelt-stormsikring_210714
 
 ## 小さな古民家を店に変える。200㎡の意味を知る
-https://kominka-techo.mossyelf3.chatgpt.site/read/small-building-new-use/
+https://djnaoyaman.github.io/kominka-techo/read/small-building-new-use/
 
 「200㎡以下なら申請は要らない」。数字はよく覚えている。肝心の、何の申請だったか。延べ面積150㎡の家を、まるごと食堂にする場合を考える。
 
@@ -1143,7 +1143,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/small-building-new-use/
 - https://www.pref.iwate.jp/morioka/hoken/kankyo/1064758/1064759.html
 
 ## 納屋に三つの専用室が入らない。町が選んだ兼用の広間
-https://kominka-techo.mossyelf3.chatgpt.site/read/strehla-hall/
+https://djnaoyaman.github.io/kominka-techo/read/strehla-hall/
 
 図書室がほしい。郷土の展示室も、催しを開く広間も。ひとつずつ丁寧に部屋をこしらえたら、納屋からはみ出してしまう。
 
@@ -1164,7 +1164,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/strehla-hall/
 - https://www.strehla.de/verzeichnis/visitenkarte/224484/bibliothek-strehla
 
 ## い草の畳を一畳ずつ、織り目に沿って掃除する
-https://kominka-techo.mossyelf3.chatgpt.site/read/tatami-grain/
+https://djnaoyaman.github.io/kominka-techo/read/tatami-grain/
 
 六畳ひと間。掃除機を奥から入口まで、ひと息にかけたくなる。ところが畳には、一畳ずつ向きがある。い草の目に沿って、こちらも向きを変える。
 
@@ -1186,7 +1186,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/tatami-grain/
 - https://www.duskin.jp/jiten/kotu/floor/tatami_01.html
 
 ## 続き間の障子を残したい。耐震診断で何を伝えるか
-https://kominka-techo.mossyelf3.chatgpt.site/read/timber-seismic-survey/
+https://djnaoyaman.github.io/kominka-techo/read/timber-seismic-survey/
 
 障子を残したい。開ければ二間続きの座敷を抜けて、庭まで風が通う。残したいのは、その風もだ。壁を入れる案が出る前に、建築士に伝えておく。
 
@@ -1207,7 +1207,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/timber-seismic-survey/
 - https://www.town.shiwa.iwate.jp/soshiki/3_1/2_1/168474156015020
 
 ## 古民家改修の見積書、二社の金額が違う理由を探す
-https://kominka-techo.mossyelf3.chatgpt.site/read/two-renovation-estimates/
+https://djnaoyaman.github.io/kominka-techo/read/two-renovation-estimates/
 
 六畳間の広さは同じでも、見積もりには差がつく。片方は床板を替えるところまで。もう片方は、その下まで。金額を比べるには、まだ早い。
 
@@ -1228,7 +1228,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/two-renovation-estimates/
 - https://www.chord.or.jp/reform/trouble.html
 
 ## 昭和の三軒家をつなぐ路地と、みんなの貸し座敷
-https://kominka-techo.mossyelf3.chatgpt.site/read/ueno-sakuragi/
+https://djnaoyaman.github.io/kominka-techo/read/ueno-sakuragi/
 
 この町に、何があったらうれしいか。焼きたてのパンが買える店。東京の谷中と上野のあいだにある「上野桜木あたり」で、パン屋が優先された理由のひとつだ。
 
@@ -1249,7 +1249,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/ueno-sakuragi/
 - https://suumo.jp/journal/2019/08/26/166626/
 
 ## 土壁の中にあるもの。竹小舞、すさ、荒壁を知る
-https://kominka-techo.mossyelf3.chatgpt.site/read/wall-layers/
+https://djnaoyaman.github.io/kominka-techo/read/wall-layers/
 
 土壁の欠けたところから、わらが一本のぞいている。奥には竹の格子。どこまで直すかを決めるには、まず、その一本が何をしているのかを知りたい。
 
@@ -1270,7 +1270,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/wall-layers/
 - https://network2010.org/article/1520
 
 ## 木製窓のすきま風を紙片で探し、すきま材を選ぶ
-https://kominka-techo.mossyelf3.chatgpt.site/read/window-seal/
+https://djnaoyaman.github.io/kominka-techo/read/window-seal/
 
 窓を閉めているのに足首が冷える。木枠から風が入るのか、ガラスのそばで空気が冷えたのか。薄い紙を細く切って、風の来る場所を探す。
 
@@ -1293,7 +1293,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/window-seal/
 - https://home.tokyo-gas.co.jp/housing/gas_user/safe/ventilation.html
 
 ## 冬の家を小さく使う。部分断熱の範囲を決める
-https://kominka-techo.mossyelf3.chatgpt.site/read/winter-zone/
+https://djnaoyaman.github.io/kominka-techo/read/winter-zone/
 
 お盆と正月にしか使わない座敷が二間。夜中に一度は通る廊下が一本。冬の家をどこから暖かくするか。間取り図には、そこを通る回数までは書いてない。
 
@@ -1313,7 +1313,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/winter-zone/
 - https://www.mlit.go.jp/jutakukentiku/house/content/001751694.pdf#page=13
 
 ## 六人の教室は続けられるか。古民家の月の収支を読む
-https://kominka-techo.mossyelf3.chatgpt.site/read/workshop-math/
+https://djnaoyaman.github.io/kominka-techo/read/workshop-math/
 
 参加費三千円。六人ずつ、月に二回。三万六千円の売上が立つ。さて、ここから、教えてくれた人にいくら払えるか。
 
@@ -1333,7 +1333,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/workshop-math/
 - https://www.jfc.go.jp/n/finance/sougyou/sougyouselfchek/page_4/
 
 ## 田んぼの中の書店は、三方の土壁に光を落とす
-https://kominka-techo.mossyelf3.chatgpt.site/read/xiadi-bookstore/
+https://djnaoyaman.github.io/kominka-techo/read/xiadi-bookstore/
 
 田んぼのそばで、水路の本を読む。一頁も進みそうにない。水の行方が気になって、いちいち顔を上げてしまう。
 
@@ -1354,7 +1354,7 @@ https://kominka-techo.mossyelf3.chatgpt.site/read/xiadi-bookstore/
 - https://wyb.chinawriter.com.cn/Pad/content/202110/18/content62018.html
 
 ## 同じ庄屋の家に、八畳の和室と十二畳の洋室がある
-https://kominka-techo.mossyelf3.chatgpt.site/read/yufuin-konjak/
+https://djnaoyaman.github.io/kominka-techo/read/yufuin-konjak/
 
 同じ屋根の下で、一人はもう眠りたい。もう一人は、まだしゃべりたい。家族旅行で部屋を選ぶとき、この二人の仲のよさは、あまりあてにならない。
 

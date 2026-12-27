@@ -1,6 +1,6 @@
-@font-face{font-family:Techo;src:url(/serif.woff) format("woff");font-weight:400 600;font-display:swap}
-@font-face{font-family:Techo;src:url(/bold.woff) format("woff");font-weight:650 900;font-display:swap}
-@font-face{font-family:Journal;src:local("Helvetica"),local("Arial"),url(/editorial.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Techo;src:url(/kominka-techo/serif.woff) format("woff");font-weight:400 600;font-display:swap}
+@font-face{font-family:Techo;src:url(/kominka-techo/bold.woff) format("woff");font-weight:650 900;font-display:swap}
+@font-face{font-family:Journal;src:local("Helvetica"),local("Arial"),url(/kominka-techo/editorial.ttf) format("truetype");font-weight:400;font-display:swap}
 :root{--ink:#080808;--base:white;--mute:#454545;--line:#aaa;--tint:#f4f4f4;--verm:var(--ink);--accent:#b8b7bc;--min:Techo,"Hiragino Mincho ProN","Yu Mincho",serif;--go:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;--en:Journal,Helvetica,Arial,sans-serif;--edge:clamp(14px,1.45vw,38px);--width:min(93%,1480px);--dock:54px}
 .cat-plan{--accent:#b8b7bc}.cat-diy{--accent:#779bde}.cat-local{--accent:#ff96bf}.cat-use{--accent:#67c9b0}.cat-world{--accent:#d4e37b}
 *{box-sizing:border-box}
@@ -128,7 +128,7 @@ footer nav{display:flex;gap:10px 26px;flex-wrap:wrap;margin:36px 0}
 .jumbo span,.bill span{line-height:inherit;font-family:var(--en);letter-spacing:inherit}
 .jumbo{font-size:17.9cqw}.jumbo span:last-child{margin-left:auto;flex-basis:68%;text-align:right}
 .jumbo small{align-self:center}
-.jumbo:after{content:"";position:absolute;left:.8%;bottom:1%;height:42%;width:30%;background:url(/img/garden.webp) center 57% / cover;filter:grayscale(1)}
+.jumbo:after{content:"";position:absolute;left:.8%;bottom:1%;height:42%;width:30%;background:url(/kominka-techo/img/garden.webp) center 57% / cover;filter:grayscale(1)}
 .frames{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw 1cqw;align-items:start;margin-inline:-.45cqw;padding-top:2cqw}
 .feature-item{position:relative;display:block;aspect-ratio:1.79;isolation:isolate;container-type:inline-size}
 .contour{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--accent);stroke-width:11;stroke-linejoin:round;overflow:visible;z-index:-1}
@@ -225,13 +225,13 @@ footer nav{display:flex;gap:10px 26px;flex-wrap:wrap;margin:36px 0}
 
 .sheet{overflow:hidden;display:block;position:relative;isolation:isolate;container-type:size;background:#eaeaea}
 .sheet>span{position:absolute;inset:0;background-image:var(--source);background-size:calc(var(--cols)*100%) calc(var(--rows)*100%);background-position:calc(var(--x)*100% / (var(--cols) - 1)) calc(var(--y)*100% / (var(--rows) - 1));background-repeat:no-repeat;transform:scale(1.034);transition:transform .55s}
-.s-craft{--source:url(/img/craft.webp)}.s-world{--source:url(/img/world.webp)}.s-tools{--source:url(/img/tools.webp)}.s-local{--source:url(/img/local.webp)}.s-icons{--source:url(/img/icons.webp)}.s-spread{--source:url(/img/spread.webp)}
+.s-craft{--source:url(/kominka-techo/img/craft.webp)}.s-world{--source:url(/kominka-techo/img/world.webp)}.s-tools{--source:url(/kominka-techo/img/tools.webp)}.s-local{--source:url(/kominka-techo/img/local.webp)}.s-icons{--source:url(/kominka-techo/img/icons.webp)}.s-spread{--source:url(/kominka-techo/img/spread.webp)}
 .sheet:not(.etch)>span{width:max(100cqw,calc(100cqh * var(--ratio,1.5)));height:max(100cqh,calc(100cqw / var(--ratio,1.5)));top:50%;left:50%;transform:translate(-50%,-50%) scale(1.035)}
 .s-spread{--ratio:2}
 .roll{border-top:1px solid var(--line)}
 .roll a{display:grid;grid-template-columns:9rem 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:19px 0;font:600 1.13rem/1.7 var(--min)}
 .roll a small{font:500 .88rem/1.7 var(--go);color:var(--verm)}
-.s-extra{--source:url(/img/extra.webp)}.s-more{--source:url(/img/more.webp)}
+.s-extra{--source:url(/kominka-techo/img/extra.webp)}.s-more{--source:url(/kominka-techo/img/more.webp)}
 .inside{padding:26px 0 80px;min-height:63vh}
 .crumb,.count,.byline,small,.caption{font-size:.875rem;color:var(--mute)}
 .crumb{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
