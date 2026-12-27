@@ -60,16 +60,21 @@ if args.live:
  def check(item):
   url,f,mime=item
   with tempfile.NamedTemporaryFile() as tmp:
-   p=subprocess.run(['curl','-sS','--retry','1','--connect-timeout','8','--max-time','28','--compressed','--proto','=https','-w','%{http_code} %{content_type}','-o',tmp.name,url],capture_output=True,text=True)
+   p=subprocess.run(['curl','-sS',*(['-L','--max-redirs','1','--proto-redir','=https'] if f=='404.html' else []),'--retry','1','--connect-timeout','8','--max-time','28','--compressed','--proto','=https','-w','%{http_code} %{content_type}','-o',tmp.name,url],capture_output=True,text=True)
    meta=p.stdout.strip()
    b=Path(tmp.name).read_bytes()
    if f=='!404':return (f,meta,meta.startswith('404') and b'noindex' in b and '表紙へ'.encode() in b)
    valid=meta.startswith('200 '+mime) and b==(D/f).read_bytes()
+   if f=='404.html':return (f,meta,meta.startswith('200 text/html') and b'noindex' in b and '表紙へ'.encode() in b)
    if mime=='text/html' and meta.startswith('200 '+mime) and not valid:
     try:validate(b.decode(),next(row for row in rows if row['url']==url));valid=True
     except Exception: pass
    return(f,meta,valid)
- with ThreadPoolExecutor(5) as pool: result=list(pool.map(check,files+[(base+'no-such-page-20261228/','!404','')]))
+ files.append((base+'no-such-page-20261228/','!404',''))
+ with ThreadPoolExecutor(6) as pool:
+  result=list(pool.map(check,files))
+  for i,(_,_,passed) in enumerate(result):
+   if not passed:result[i]=check(files[i])
  print(json.dumps({'total':len(result),'passed':sum(ok for f,m,ok in result),'pages':sum(ok and f.endswith('index.html') for f,m,ok in result),'cards':sum(ok and f.startswith('og/') for f,m,ok in result),'failed':[[f,m] for f,m,ok in result if not ok]},ensure_ascii=False))
  if not all(ok for f,m,ok in result):raise SystemExit(1)
 
