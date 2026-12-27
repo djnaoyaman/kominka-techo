@@ -45,10 +45,13 @@
     } catch { return 'blocked'; }
   }
 
+  // MINA Official is initialized by the shared GTM container on gtm.js.
+  // Queue Google tag commands for that destination only. No other loader or config.
+  function cmd() { window.dataLayer.push(arguments); }
+
   function load() {
     if (loaded) return;
     const layer = window.dataLayer = window.dataLayer || [];
-    const cmd = function() { layer.push(arguments); };
     // No consent-mode pings before opt-in. Never enable ads or automatic page views.
     cmd('consent', 'default', {
       analytics_storage:'granted', ad_storage:'denied', ad_user_data:'denied',
@@ -79,8 +82,7 @@
     if (!ready || failed || stopped || document.prerendering || choice() !== 'granted') return;
     try {
       load();
-      window.dataLayer.push({...page, event, game_mode:undefined, method:undefined,
-        target_site_id:undefined, ...extra});
+      cmd('event', event, {...page, ...extra, send_to:GA4_ID});
       if (event === 'page_view') counted = true;
     } catch { failed = true; stop(); }
   }

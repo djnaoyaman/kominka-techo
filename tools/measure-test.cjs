@@ -23,7 +23,7 @@ function simulate(mode){
  seen['mina:activity']?.({detail:{site_id:'kominka_techo',event:'share',method:'copy_link',query:'DO_NOT_SEND'}});
  const layer=self.dataLayer||[];
  if(mode==='reader'){
-  assert.equal(requests.length,1);assert.equal(layer.filter(i=>i.event==='page_view').length,1);assert.equal(layer.filter(i=>i.event==='share').length,1);assert(!JSON.stringify(layer).includes('DO_NOT_SEND'));
+  assert.equal(requests.length,1);assert.equal(layer.filter(i=>i[0]==='event'&&i[1]==='page_view'&&i[2].send_to==='G-H8FLV1B8H1').length,1);assert.equal(layer.filter(i=>i[0]==='event'&&i[1]==='share'&&i[2].method==='copy_link').length,1);assert(!JSON.stringify(layer).includes('DO_NOT_SEND'));
   const n=layer.length;stored['mina:opt-out']='1';seen.storage();seen['mina:activity']({detail:{site_id:'kominka_techo',event:'search'}});assert.equal(layer.length,n);
  }else{assert.equal(requests.length,0);assert.equal(layer.length,0)}
 }
