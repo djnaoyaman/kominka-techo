@@ -1,0 +1,86 @@
+{
+  "version": "2.1.0",
+  "site_url": "https://djnaoyaman.github.io/kominka-techo/",
+  "source_mode": "generated",
+  "public_root": ".",
+  "analytics_mode": "consent",
+  "loader": "mina-measure.js",
+  "exclude": [
+    "tests",
+    "tools",
+    "scripts"
+  ],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "robots.txt",
+    "mina-measure.js",
+    "read/asbestos-before-diy/index.html",
+    "saved/index.html",
+    "cases/index.html",
+    "edition.json",
+    "index.json",
+    "logo/Kominka-15.svg",
+    "app.js",
+    "extras.js",
+    "style.css"
+  ],
+  "required_repo_files": [
+    "tools/check-clipboard.cjs",
+    "tools/check_release.py",
+    "tools/measure-test.cjs",
+    "tools/rebuild.py",
+    "tools/source/build.py",
+    "tools/source/cover.py",
+    "tools/source/data/craft-rounds.json",
+    "tools/source/data/craft.json",
+    "tools/source/data/desk-rounds.json",
+    "tools/source/data/desk.json",
+    "tools/source/data/japan-rounds.json",
+    "tools/source/data/japan.json",
+    "tools/source/data/local.json",
+    "tools/source/data/more.json",
+    "tools/source/data/washi.json",
+    "tools/source/data/world-rounds.json",
+    "tools/source/data/world.json",
+    "tools/source/fonts.py",
+    "tools/source/house.py",
+    "tools/source/release/base.css",
+    "tools/source/release/base.js",
+    "tools/source/release/check-art.cjs",
+    "tools/source/release/extras.css",
+    "tools/source/release/extras.js",
+    "tools/source/release/launch.py",
+    "tools/source/release/make-art.cjs",
+    "tools/source/release/measure.in.js",
+    "tools/source/verify.py"
+  ],
+  "live_samples": [
+    "mina-measure.js",
+    "read/asbestos-before-diy/index.html",
+    "saved/index.html",
+    "cases/index.html",
+    "edition.json",
+    "index.json",
+    "logo/Kominka-15.svg",
+    "app.js",
+    "extras.js",
+    "style.css"
+  ],
+  "samples": [
+    "read/asbestos-before-diy/index.html",
+    "saved/index.html",
+    "cases/index.html"
+  ],
+  "interaction": "finder",
+  "selector": "[data-open=\"finder\"]",
+  "source": "tools/source/",
+  "build_commands": [
+    [
+      "python3",
+      "tools/rebuild.py",
+      "{output}",
+      "--pages"
+    ]
+  ]
+}
